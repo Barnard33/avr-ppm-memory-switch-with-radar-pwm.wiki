@@ -9,4 +9,4 @@ a small gear motor, e.g., for a radar on a model boat.
 *This code is only intended to be used for educational purposes.
 It is not production stable and must under no circumstance be used in any kind of radio controlled machinery, e.g., planes, cars, boats, etc.*
 
-image::http://github.com/Barnard33/avr-ppm-memory-switch-with-radar-pwm/blob/master/circuit-diagram.png[circuit diagram]
+image::https://github.com/Barnard33/avr-ppm-memory-switch-with-radar-pwm/blob/master/circuit-diagram.png[circuit diagram]
