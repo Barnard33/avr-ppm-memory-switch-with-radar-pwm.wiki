@@ -9,4 +9,37 @@ a small gear motor, e.g., for a radar on a model boat.
 *This code is only intended to be used for educational purposes.
 It is not production stable and must under no circumstance be used in any kind of radio controlled machinery, e.g., planes, cars, boats, etc.*
 
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see <http://www.gnu.org/licenses/>.
+
+== Application Notes
+
+Place C1 very close to the VCC and GND pins of the µC.
+
+The reset line has an internal pull-up resistor, but if the environment is noisy, as it is in a R/C model, it can be insufficient and resets can occur sporadically. 
+
+If you want to update the program although the micro controller sticks on its bread board (in-circuit programming), it is necessary to allow entering both, the high-voltage programming mode and the ordinary low level reset. This can be achieved by applying an external pull-up resistor to the RESET line.
+This pull-up resistor makes sure that the RESET line does not go low unintended. The pull-up should not be so strong that the programmer cannot trigger a reset by drawing the RESET line to low. Refer to the datasheet for the value of the pull-up resistor on specific devices. 
+
+The pull-up resistor R4 works perfectly with the AVR ISP MKII programmer.
+The capacitator C2 is only necessary if you are still observing unintended resets.
+
+All output pins are switching VCC to GND.
+Hence, the connector X1 provides a common VCC.
+
+* X1-1 VCC
+* X1-2 drives the gear motor
+* X1-3 drives LED navigation lights
+* X1-4 drives LED navigation lights
+
 image::https://github.com/Barnard33/avr-ppm-memory-switch-with-radar-pwm/blob/master/circuit-diagram.png[circuit diagram]
