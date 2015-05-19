@@ -26,6 +26,8 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 
 == Application Notes
 
+image::https://github.com/Barnard33/avr-ppm-memory-switch-with-radar-pwm/blob/master/circuit-diagram.png[circuit diagram]
+
 Place C1 very close to the VCC and GND pins of the µC.
 
 The reset line has an internal pull-up resistor, but if the environment is noisy, as it is in a R/C model, it can be insufficient and resets can occur sporadically. 
@@ -43,5 +45,3 @@ Hence, the connector X1 provides a common VCC.
 * X1-2 drives the gear motor
 * X1-3 drives LED navigation lights
 * X1-4 drives LED navigation lights
-
-image::https://github.com/Barnard33/avr-ppm-memory-switch-with-radar-pwm/blob/master/circuit-diagram.png[circuit diagram]
