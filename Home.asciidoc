@@ -1,4 +1,4 @@
-=avr-ppm-memory-switch-with-radar-pwm
+= avr-ppm-memory-switch-with-radar-pwm
 
 An experimental (not production stable) R/C memory switch based on ATTiny 13A.
 
